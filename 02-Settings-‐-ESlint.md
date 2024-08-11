@@ -10,6 +10,8 @@ $ ./node_modules/.bin/eslint --init
 
 init 커맨드 입력 후 객관식 프롬프트가 나오면 위와 같이 선택한다.
 
+<br/>
+
 ## Airbnb
 
 ```bash
@@ -25,11 +27,13 @@ npx install-peerdeps --dev eslint-config-airbnb-typescript
 # 위 질문에서 yarn 을 사용하고 있다면 y를 입력
 ```
 
-```bash
+```shell
 $ yarn add --dev eslint-plugin-prettier eslint-config-prettier babel-plugin-module-resolver eslint-import-resolver-babel-module
 ```
 
-.eslintrc.js
+<br/>
+
+.eslintrc.js 파일 수정
 ```js
 module.exports = {
   env: {
@@ -90,4 +94,52 @@ module.exports = {
     },
   },
 };
+```
+
+<br/>
+
+tsconfig.json 파일 수정
+
+```json
+{
+  "extends": "@tsconfig/react-native/tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": "./"
+  },
+  "paths": {
+    "@src/*": ["src/*"]
+  },
+  "include": ["__tests__", "src", ".eslintrc.js", "index.js"],
+  "exclude": ["node_modules", "jest.config.js"]
+}
+```
+
+<br/>
+
+babel.config.js 파일 수정
+
+```js
+module.exports = {
+  presets: ['module:metro-react-native-babel-preset'],
+  plugins: [
+    [
+      'module-resolver',
+      {
+        root: ['.'],
+        alias: { '@src': './src' },
+      },
+    ],
+  ],
+};
+```
+
+<br/>
+
+package.json yarn 커맨드 추가
+```json
+{
+  "scripts": {
+    "lint": "eslint --fix '{**/*,*}.{js,ts,jsx,tsx}'"
+  }
+}
 ```
