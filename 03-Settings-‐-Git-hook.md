@@ -18,8 +18,16 @@ linter가 스테이징 상태의 파일에만 적용될 수 있도록 한다.
 
 ```json
 "scripts": {
+  "lint": "eslint --fix '{**/*,*}.{js,ts,jsx,tsx}'",
+  "format": "prettier --write '{**/*,*}.{js,ts,jsx,tsx}'",
   "prepare": "husky install"
-}
+},
+"lint-staged": {
+  "{**/*,*}.{js,ts,jsx,tsx}": [
+    "yarn format",
+    "yarn lint"
+  ]
+},
 ```
 
 <br/>
