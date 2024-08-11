@@ -1,3 +1,10 @@
-# React Native
+# React Native playground
 
+
+## Intro
+보일러플레이트 겸 실험용 RN 레포입니다.
+
+<br/>
+
+## Settings
 * [Prettier](https://github.com/HHJ-S2/playground-rn/wiki/Settings)
