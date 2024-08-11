@@ -1,12 +1,8 @@
 # Prettier
 
-## 설치
-
 ```bash
 $ yarn add --dev prettier
 ```
-
-## 설정
 
 #### prettierrc.js
 ```js
