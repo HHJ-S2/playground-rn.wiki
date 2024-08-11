@@ -1,10 +1,12 @@
 # Prettier
 
+설치
+
 ```bash
 $ yarn add --dev prettier
 ```
 
-#### prettierrc.js
+prettierrc.js
 ```js
 module.exports = {
   bracketSpacing: true,
@@ -16,7 +18,7 @@ module.exports = {
 }
 ```
 
-#### pacage.json
+pacage.json
 ```js
 {
   "scripts": {
