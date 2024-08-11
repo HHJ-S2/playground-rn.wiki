@@ -1,12 +1,10 @@
 # Prettier
 
-설치
-
 ```bash
 $ yarn add --dev prettier
 ```
 
-prettierrc.js
+#### prettierrc.js 파일 수정
 ```js
 module.exports = {
   bracketSpacing: true,
@@ -31,7 +29,6 @@ pacage.json
 
 # ESlint
 
-설치
 ```shell
 $ yarn add --dev eslint
 
@@ -39,6 +36,7 @@ $ ./node_modules/.bin/eslint --init
 ```
 
 <img width="762" alt="스크린샷 2024-07-28 오후 9 11 39" src="https://github.com/user-attachments/assets/11add115-4083-47dd-9473-bf1d89ed7baf">
+
 init 커맨드 입력 후 객관식 프롬프트가 나오면 위와 같이 선택한다.
 
 ## Airbnb
@@ -61,4 +59,65 @@ $ yarn add --dev eslint-plugin-prettier eslint-config-prettier babel-plugin-modu
 ```
 
 .eslintrc.js
+```js
+module.exports = {
+  env: {
+    browser: true,
+    es2021: true,
+    node: true,
+  },
+  extends: [
+    'plugin:react/recommended',
+    'plugin:@typescript-eslint/recommended',
+    'plugin:@typescript-eslint/recommended-requiring-type-checking',
+    'airbnb',
+    'airbnb-typescript',
+    'airbnb/hooks',
+    'plugin:prettier/recommended',
+  ],
+  parser: '@typescript-eslint/parser',
+  parserOptions: {
+    project: './tsconfig.json',
+    ecmaFeatures: {
+      jsx: true,
+    },
+    ecmaVersion: 12,
+    sourceType: 'module',
+  },
+  plugins: ['react', '@typescript-eslint', 'prettier'],
+  ignorePatterns: ['__tests__/**', 'jest.config.js', 'babel.config.js', 'metro.config.js', 'prettierrc.js'],
+  rules: {
+    'prettier/prettier': ['error', { endOfLine: 'auto' }],
+    'max-len': ['warn', { code: 120 }],
+    '@typescript-eslint/no-use-before-define': ['error', { functions: true, classes: true, variables: false }],
+    'react/require-default-props': 'off',
+    'react/jsx-curly-brace-presence': 'off',
+    '@typescript-eslint/no-throw-literal': 'off',
+    'react/prop-types': 'off',
+    'react/jsx-props-no-spreading': 'off',
+    '@typescript-eslint/no-misused-promises': 'off',
+    'import/prefer-default-export': 'off',
+    'no-shadow': 'off',
+    'import/order': [
+      'error',
+      {
+        pathGroups: [
+          { pattern: 'react*', group: 'builtin', position: 'before' },
+          { pattern: '@src/**', group: 'external', position: 'after' },
+        ],
+        pathGroupsExcludedImportTypes: ['builtin'],
+        alphabetize: { order: 'asc' },
+      },
+    ],
+  },
+  settings: {
+    react: {
+      version: 'detect',
+    },
+    'import/resolver': {
+      'babel-module': {},
+    },
+  },
+};
+```
 
