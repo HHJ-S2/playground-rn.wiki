@@ -7,4 +7,5 @@
 <br/>
 
 ## Settings
-* [Prettier](https://github.com/HHJ-S2/playground-rn/wiki/Settings)
+* [Prettier](https://github.com/HHJ-S2/playground-rn/wiki/01-Settings-%E2%80%90-Prettier)
+* [ESlint](https://github.com/HHJ-S2/playground-rn/wiki/01-Settings-%E2%80%90-Prettier)
