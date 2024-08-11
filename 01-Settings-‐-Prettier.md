@@ -20,8 +20,8 @@ module.exports = {
 
 <br/>
 
-pacage.json 파일 수정
-```js
+pacage.json yarn 커맨드 추가
+```json
 {
   "scripts": {
     "format": "prettier --write '{**/*,*}.{js,ts,jsx,tsx}'"
