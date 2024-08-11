@@ -1,7 +1,5 @@
 # Husky
 
-## install
-
 **husky**
 ```shell
 $ npx husky-init && yarn
