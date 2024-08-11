@@ -18,12 +18,9 @@ linter가 스테이징 상태의 파일에만 적용될 수 있도록 한다.
 
 ```json
 "scripts": {
-  "prepare": "husky install",
-  "format": "prettier --cache --write ."
+  "prepare": "husky install"
 }
 ```
-
-format 을 추가하면 이미 검사한 lint, prettier 는 캐싱처리된다.
 
 <br/>
 
