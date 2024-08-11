@@ -3,7 +3,9 @@
 ```bash
 $ yarn add --dev prettier
 ```
+
 <br/>
+
 prettierrc.js 파일 수정
 ```js
 module.exports = {
@@ -15,7 +17,9 @@ module.exports = {
   printWidth: 120,
 }
 ```
+
 <br/>
+
 pacage.json 파일 수정
 ```js
 {
