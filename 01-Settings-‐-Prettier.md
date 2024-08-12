@@ -6,7 +6,7 @@ $ yarn add --dev prettier
 
 <br/>
 
-prettierrc.js 파일 수정
+**prettierrc.js 파일 수정**
 ```js
 module.exports = {
   bracketSpacing: true,
@@ -20,7 +20,7 @@ module.exports = {
 
 <br/>
 
-pacage.json yarn 커맨드 추가
+**pacage.json yarn 커맨드 추가**
 ```json
 {
   "scripts": {
