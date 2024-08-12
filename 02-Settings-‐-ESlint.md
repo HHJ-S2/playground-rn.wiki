@@ -33,7 +33,7 @@ $ yarn add --dev eslint-plugin-prettier eslint-config-prettier babel-plugin-modu
 
 <br/>
 
-.eslintrc.js 파일 수정
+**.eslintrc.js 파일 수정**
 ```js
 module.exports = {
   env: {
@@ -98,7 +98,7 @@ module.exports = {
 
 <br/>
 
-tsconfig.json 파일 수정
+**tsconfig.json 파일 수정**
 
 ```json
 {
@@ -116,7 +116,7 @@ tsconfig.json 파일 수정
 
 <br/>
 
-babel.config.js 파일 수정
+**babel.config.js 파일 수정**
 
 ```js
 module.exports = {
@@ -135,7 +135,8 @@ module.exports = {
 
 <br/>
 
-package.json yarn 커맨드 추가
+**package.json yarn 커맨드 추가**
+
 ```json
 {
   "scripts": {
