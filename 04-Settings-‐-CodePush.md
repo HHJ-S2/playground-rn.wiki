@@ -180,10 +180,12 @@ public class MainApplication ... {
 
 **iOS**
 
-Add CodePushDeploymentKey in Info.plist
+Xcode를 통해 새로운 User-Defined 추가한다. 키는 `CODE_PUSH_DEPLOYMENT_KEY`로 하고 각 빌드 환경에 맞게 추가한다.
 
-Define CODE_PUSH_DEPLOYMENT_KEY in each build configurations (PROJECT > Build Settings > + (Add User-Defined Setting))
-Add CodePushDeploymentKey as a key, $(CODE_PUSH_DEPLOYMENT_KEY) as a value in Info.plist
+TARGETS > PROJECT > Build Settings > + (Add User-Defined Setting)
+
+![image](https://github.com/user-attachments/assets/b69694ca-d3ed-4758-ac94-f5a6d6a26207)
+
 
 <br/>
 
