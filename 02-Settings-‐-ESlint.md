@@ -2,15 +2,7 @@
 
 ```shell
 $ yarn add --dev eslint
-
-$ ./node_modules/.bin/eslint --init
 ```
-
-<img width="762" alt="스크린샷 2024-07-28 오후 9 11 39" src="https://github.com/user-attachments/assets/11add115-4083-47dd-9473-bf1d89ed7baf">
-
-init 커맨드 입력 후 객관식 프롬프트가 나오면 위와 같이 선택한다.
-
-<br/>
 
 ## Airbnb
 
