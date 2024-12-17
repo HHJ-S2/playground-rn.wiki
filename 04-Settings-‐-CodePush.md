@@ -194,7 +194,7 @@ TARGETS > PROJECT > Build Settings > + (Add User-Defined Setting)
 ```json
 "script": {
   "codepush:android:dev": "appcenter codepush release-react -a playground/playground-android -d Development -t $(grep AOS_APP_VERSION .env.development | cut -d '=' -f2)",
-    "codepush:android:pro": "appcenter codepush release-react -a playground/playground-android -d Production -t $(grep AOS_APP_VERSION env/.env.production | cut -d '=' -f2)",
+  "codepush:android:pro": "appcenter codepush release-react -a playground/playground-android -d Production -t $(grep AOS_APP_VERSION env/.env.production | cut -d '=' -f2)",
   "codepush:ios:dev": "appcenter codepush release-react -a playground/playground-ios -d Development -c Development -t $(grep IOS_APP_VERSION .env.development | cut -d '=' -f2)",
   "codepush:ios:pro": "appcenter codepush release-react -a playground/playground-ios -d Release -c Production -t $(grep IOS_APP_VERSION .env | cut -d '=' -f2)"
 }
