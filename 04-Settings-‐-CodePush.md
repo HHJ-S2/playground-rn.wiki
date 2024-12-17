@@ -191,11 +191,17 @@ TARGETS > PROJECT > Build Settings > + (Add User-Defined Setting)
 
 마지막으로 pakage.json 파일에 코드푸시 명령어를 추가하면 완료.
 
+예시
+```shell
+# appcenter codepush release-react -a <ownername>/<appname> -d <DeploymentName>
+appcenter codepush release-react -a <ownername>/<appname> -d Production
+```
+
 ```json
 "script": {
-  "codepush:android:dev": "appcenter codepush release-react -a playground/playground-android -d Development -t $(grep AOS_APP_VERSION .env.development | cut -d '=' -f2)",
-  "codepush:android:pro": "appcenter codepush release-react -a playground/playground-android -d Production -t $(grep AOS_APP_VERSION env/.env.production | cut -d '=' -f2)",
-  "codepush:ios:dev": "appcenter codepush release-react -a playground/playground-ios -d Development -c Development -t $(grep IOS_APP_VERSION .env.development | cut -d '=' -f2)",
-  "codepush:ios:pro": "appcenter codepush release-react -a playground/playground-ios -d Release -c Production -t $(grep IOS_APP_VERSION .env | cut -d '=' -f2)"
+    "codepush:android:dev": "appcenter codepush release-react -a playground/react-native-playground-android -d Development",
+    "codepush:android:pro": "appcenter codepush release-react -a playground/react-native-playground-android -d Production",
+    "codepush:ios:dev": "appcenter codepush release-react -a playground/react-native-playground-ios -d Development",
+    "codepush:ios:pro": "appcenter codepush release-react -a playground/react-native-playground-ios -d Production",
 }
 ```
